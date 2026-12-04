@@ -1,0 +1,14 @@
+# Obsidian per-device UI state (noisy diffs on every click)
+brain/.obsidian/workspace.json
+brain/.obsidian/workspace-mobile.json
+
+# Scratch note & OS artifacts
+brain/Untitled.md
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / editor caches
+__pycache__/
+*.pyc
+*.tmp

@@ -1,0 +1,256 @@
+{
+  "nodes": [
+    {
+      "id": "sun-core",
+      "type": "file",
+      "file": "00-Sun/00 Start Here.md",
+      "x": -190,
+      "y": -150,
+      "width": 380,
+      "height": 300,
+      "color": "#FFD166"
+    },
+    {
+      "id": "planet-projects",
+      "type": "file",
+      "file": "01-Projects/01 Planet - Projects.md",
+      "x": -160,
+      "y": -640,
+      "width": 320,
+      "height": 230,
+      "color": "#38BDF8"
+    },
+    {
+      "id": "planet-engineering",
+      "type": "file",
+      "file": "02-Engineering/02 Planet - Engineering.md",
+      "x": 340,
+      "y": -430,
+      "width": 320,
+      "height": 230,
+      "color": "#818CF8"
+    },
+    {
+      "id": "planet-design",
+      "type": "file",
+      "file": "03-Design-And-Galleries/03 Planet - Design & Galleries.md",
+      "x": 420,
+      "y": 40,
+      "width": 320,
+      "height": 230,
+      "color": "#F472B6"
+    },
+    {
+      "id": "planet-product",
+      "type": "file",
+      "file": "04-Product-And-UX/04 Planet - Product & UX.md",
+      "x": 120,
+      "y": 380,
+      "width": 320,
+      "height": 230,
+      "color": "#FB923C"
+    },
+    {
+      "id": "planet-ai",
+      "type": "file",
+      "file": "05-AI-And-Automation/05 Planet - AI & Automation.md",
+      "x": -440,
+      "y": 380,
+      "width": 320,
+      "height": 230,
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "planet-lessons",
+      "type": "file",
+      "file": "06-Lessons/06 Planet - Lessons.md",
+      "x": -740,
+      "y": 40,
+      "width": 320,
+      "height": 230,
+      "color": "#4ADE80"
+    },
+    {
+      "id": "planet-stars",
+      "type": "file",
+      "file": "07-Stars-And-Ideas/07 Planet - Stars & Ideas.md",
+      "x": -660,
+      "y": -430,
+      "width": 320,
+      "height": 230,
+      "color": "#E2E8F0"
+    },
+    {
+      "id": "constellation-engineering",
+      "type": "file",
+      "file": "02-Engineering/Constellation - Engineering & QA Skills.md",
+      "x": 780,
+      "y": -680,
+      "width": 320,
+      "height": 200,
+      "color": "#818CF8"
+    },
+    {
+      "id": "constellation-design",
+      "type": "file",
+      "file": "03-Design-And-Galleries/Constellation - Design & UI Skills.md",
+      "x": 880,
+      "y": 55,
+      "width": 320,
+      "height": 200,
+      "color": "#F472B6"
+    },
+    {
+      "id": "constellation-product",
+      "type": "file",
+      "file": "04-Product-And-UX/Constellation - Product & Decision Skills.md",
+      "x": 340,
+      "y": 760,
+      "width": 320,
+      "height": 200,
+      "color": "#FB923C"
+    },
+    {
+      "id": "skills-inventory",
+      "type": "file",
+      "file": "Skills Inventory.md",
+      "x": -440,
+      "y": 760,
+      "width": 320,
+      "height": 200,
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "constellation-swarm",
+      "type": "file",
+      "file": "05-AI-And-Automation/Constellation - Swarm, Workflows & Evals.md",
+      "x": -840,
+      "y": 760,
+      "width": 320,
+      "height": 200,
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "constellation-ecc",
+      "type": "file",
+      "file": "05-AI-And-Automation/Constellation - ECC & Skill Tooling.md",
+      "x": -440,
+      "y": 1040,
+      "width": 320,
+      "height": 200,
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "constellation-memory",
+      "type": "file",
+      "file": "06-Lessons/Constellation - Memory & Learning Skills.md",
+      "x": -1200,
+      "y": 55,
+      "width": 320,
+      "height": 200,
+      "color": "#4ADE80"
+    },
+    {
+      "id": "constellation-platform",
+      "type": "file",
+      "file": "07-Stars-And-Ideas/Constellation - Platform & Integrations.md",
+      "x": -1100,
+      "y": -680,
+      "width": 320,
+      "height": 200,
+      "color": "#E2E8F0"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-sun-projects",
+      "fromNode": "sun-core",
+      "toNode": "planet-projects",
+      "color": "#38BDF8"
+    },
+    {
+      "id": "edge-sun-engineering",
+      "fromNode": "sun-core",
+      "toNode": "planet-engineering",
+      "color": "#818CF8"
+    },
+    {
+      "id": "edge-sun-design",
+      "fromNode": "sun-core",
+      "toNode": "planet-design",
+      "color": "#F472B6"
+    },
+    {
+      "id": "edge-sun-product",
+      "fromNode": "sun-core",
+      "toNode": "planet-product",
+      "color": "#FB923C"
+    },
+    {
+      "id": "edge-sun-ai",
+      "fromNode": "sun-core",
+      "toNode": "planet-ai",
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "edge-sun-lessons",
+      "fromNode": "sun-core",
+      "toNode": "planet-lessons",
+      "color": "#4ADE80"
+    },
+    {
+      "id": "edge-sun-stars",
+      "fromNode": "sun-core",
+      "toNode": "planet-stars",
+      "color": "#E2E8F0"
+    },
+    {
+      "id": "edge-eng-constellation",
+      "fromNode": "planet-engineering",
+      "toNode": "constellation-engineering",
+      "color": "#818CF8"
+    },
+    {
+      "id": "edge-design-constellation",
+      "fromNode": "planet-design",
+      "toNode": "constellation-design",
+      "color": "#F472B6"
+    },
+    {
+      "id": "edge-product-constellation",
+      "fromNode": "planet-product",
+      "toNode": "constellation-product",
+      "color": "#FB923C"
+    },
+    {
+      "id": "edge-ai-inventory",
+      "fromNode": "planet-ai",
+      "toNode": "skills-inventory",
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "edge-ai-swarm",
+      "fromNode": "planet-ai",
+      "toNode": "constellation-swarm",
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "edge-inventory-ecc",
+      "fromNode": "skills-inventory",
+      "toNode": "constellation-ecc",
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "edge-lessons-memory",
+      "fromNode": "planet-lessons",
+      "toNode": "constellation-memory",
+      "color": "#4ADE80"
+    },
+    {
+      "id": "edge-stars-platform",
+      "fromNode": "planet-stars",
+      "toNode": "constellation-platform",
+      "color": "#E2E8F0"
+    }
+  ]
+}
