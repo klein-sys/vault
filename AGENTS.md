@@ -25,3 +25,5 @@ The `brain/` directory is an Obsidian vault structured as a **Solar System** sha
    - Use Obsidian templates in `brain/99-System/Templates/` as the schema for new notes.
 4. **Close the loop with lessons:**
    - When resolving a non-obvious bug, discovering an important constraint, or establishing a new cross-project preference, add a dated lesson under `brain/06-Lessons/YYYY-MM-DD - <Title>.md` and link it in `brain/06-Lessons/06 Planet - Lessons.md`.
+5. **Always commit and push vault updates:**
+   - Whenever you add, edit, or delete files in this workspace (`C:\Users\JOHNSON\Downloads\brain`), commit cleanly and push to `origin main` (`https://github.com/klein-sys/vault.git`) before finishing (`Rule - Always Commit and Push Vault Updates`). Run `git push` non-interactively (`GIT_TERMINAL_PROMPT=0`, `GCM_INTERACTIVE=never`) so it fails fast instead of hanging if GitHub auth is missing.

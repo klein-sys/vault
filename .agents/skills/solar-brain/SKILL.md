@@ -43,6 +43,7 @@ Operates the shared Solar System Obsidian vault at `C:\Users\JOHNSON\Downloads\b
 2. **New UI/visual reference:** Drop screenshots into `03-Design-And-Galleries/Assets/` and annotate them via `99-System/Templates/Template - Visual Gallery.md` (`Shows`, `Why it works`, `Avoid`, `Linked`).
 3. **Loose idea / tool / snippet:** Create `07-Stars-And-Ideas/Star - <Title>.md` following `99-System/Templates/Template - Star.md` and link it to relevant Planets.
 4. **New category outgrowing Stars:** Create `<NN>-<Category>/<NN> Planet - <Category>.md` using `99-System/Templates/Template - Planet.md`, link it from `00-Sun/00 Start Here.md`, and add a color group in `.obsidian/graph.json`.
+5. **Always commit & push to GitHub:** Whenever you update any file in `C:\Users\JOHNSON\Downloads\brain`, commit with a clear message and push to `origin main` (`https://github.com/klein-sys/vault.git`) using non-interactive flags (`GIT_TERMINAL_PROMPT=0`, `GCM_INTERACTIVE=never`) so it never hangs on missing auth.
 
 ## Validation
 - Every new Markdown note must include YAML frontmatter (`type`, `planet`, `tags`, and `updated` or `date`) and at least one valid `[[wikilink]]` to an existing Planet or Sun note (no orphans).

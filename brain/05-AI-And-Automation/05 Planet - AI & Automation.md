@@ -17,13 +17,12 @@ Prompt engineering patterns, Antigravity rules/skills, agent workflows, evaluati
 
 ## Active Rules & Patterns
 - [[Rule - Just-In-Time Brain Retrieval]]
+- [[Rule - Always Commit and Push Vault Updates]] — Commit and push every vault update to `origin/main`
 - [[Playbook - AI Vault Population and Maintenance]] — Growing stack defaults and keeping notes atomic
 - [[Agent Routing]]
-- [[Skills Inventory]] — Satellite index of 71 mirrored Antigravity/ECC/Drive skills (plus global `solar-brain` skill at `~/.gemini/config/skills/solar-brain/SKILL.md`)
-- [[Skills Inventory]] — Mirrored library of all 71 installed Antigravity, ECC, and Drive skills (`skills/`)
 
 ## Skills Galaxy & Constellations
-- [[Skills Inventory]] — Complete Galaxy Atlas of all 71 installed skills
+- [[Skills Inventory]] — Complete Galaxy Atlas of all 71 mirrored Antigravity, ECC, and Drive skills (`skills/`, plus global `solar-brain` skill at `~/.gemini/config/skills/solar-brain/SKILL.md`)
 - [[Constellation - Swarm, Workflows & Evals]] — 13 swarm, automation, workflow, eval & verification skills
 - [[Constellation - ECC & Skill Tooling]] — 11 ECC configuration, hookify, compliance & skill-ops skills
 
