@@ -39,3 +39,8 @@ updated: 2026-12-04
 ## Recent Project Lessons
 - [[2026-12-04 - APK Signature v3 Staging Integrity]]
 - [[2026-12-04 - Applying Vault Density and Stack Defaults]]
+
+<!-- codex-vault-audit -->
+## Current checkpoint
+
+The earlier baseline above documents v1.6.0. The public README now describes the v1.8.0 desktop development snapshot. Resume with [FlashDock learned notes](FlashDock/FlashDocklearned.md) and the [current workflow](FlashDock/workflow.md).

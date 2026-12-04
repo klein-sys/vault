@@ -30,3 +30,11 @@ Prompt engineering patterns, Antigravity rules/skills, agent workflows, evaluati
 - [[02 Planet - Engineering]]
 - [[06 Planet - Lessons]]
 - [[01 Planet - Projects]]
+
+<!-- codex-vault-audit -->
+## Codex project workflow
+
+- [Codex Start Here](../Codex/Start%20Here.md)
+- [Codex skill catalog](../Codex/Skill%20Catalog.md)
+- [Codex plugin catalog](../Codex/Plugin%20Catalog.md)
+- [Project kickoff setup](../Codex/Project%20Kickoff%20Setup.md)

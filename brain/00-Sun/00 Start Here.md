@@ -43,3 +43,17 @@ updated: 2026-12-04
 2. **Every Star belongs to a Planet (or several).** Always link new notes back to at least one Planet hub (`[[02 Planet - Engineering]]`, etc.) and any related Stars so Obsidian's Graph View forms real constellations.
 3. **Feed lessons back into the Sun/Planets.** Whenever you solve a tricky bug, nail a design pattern, or learn a tool quirk, create a note under `06-Lessons/` so no future project repeats the mistake.
 4. **Spawn new Planets freely.** Duplicate [[Template - Planet]] when a new major category outgrows `07-Stars-And-Ideas`.
+
+<!-- codex-vault-audit -->
+## Project audit and kickoff
+
+- [Which projects have a working setup?](../01-Projects/Project%20Audit%20Index.md)
+- [What should I pick up next?](../01-Projects/Open%20Questions%20and%20Next%20Actions.md)
+- [Where have I solved something like this?](../06-Lessons/Reusable%20Lessons.md)
+- [Which skills have I used?](../Codex/Skill%20Catalog.md#observed-use)
+- [What app tools are available?](../Codex/Plugin%20Catalog.md)
+- [Start a new project with Codex](../Codex/Start%20Here.md)
+- [Audit coverage and refresh status](../99-System/Project%20Audit%20Register.md)
+
+<!-- kickoff-verification -->
+- [How this vault was verified](../99-System/Audit%20Verification.md)

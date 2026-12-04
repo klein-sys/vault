@@ -28,3 +28,8 @@ Use [[Template - Lesson]] and include:
 1. **Root cause** (what actually broke or worked)
 2. **Transferable rule** (how to avoid or repeat it in *any* project)
 3. **Linked Planet / Project** (never leave a lesson unlinked)
+
+<!-- codex-vault-audit -->
+## Reusable findings
+
+- [Cross-project lessons](Reusable%20Lessons.md)
