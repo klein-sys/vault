@@ -36,3 +36,16 @@ Published source inspected for this project. [ashen-tangent-but-3d README](https
 ## Skills and plugins
 
 Use the checks in the workflow and the [skill routing guide](../../Codex/Skill%20Routing.md) when extending the project.
+
+<!-- github-repository-audit:start -->
+## GitHub audit checkpoint
+
+The newer deployment fork publishes a v1.0.0 release and later HUD work. The older development mirror’s latest history is about village narration. Treat the tagged artifact, the current demo repository, and the older mirror as distinct checkpoints.
+
+**Resume check** — Verify a compact dialogue or boss HUD on a phone-sized viewport and compare the exact revision before updating an offline demo.
+
+- [klein-sys/ashen-tangent-but-3d at 915fbc7d](https://github.com/klein-sys/ashen-tangent-but-3d/tree/915fbc7d6ee4278809848425917727f511e12da0) · [README.md](https://github.com/klein-sys/ashen-tangent-but-3d/blob/915fbc7d6ee4278809848425917727f511e12da0/README.md) · [package.json](https://github.com/klein-sys/ashen-tangent-but-3d/blob/915fbc7d6ee4278809848425917727f511e12da0/package.json) · [tests/inputAndSettings.test.ts](https://github.com/klein-sys/ashen-tangent-but-3d/blob/915fbc7d6ee4278809848425917727f511e12da0/tests/inputAndSettings.test.ts) · [vercel.json](https://github.com/klein-sys/ashen-tangent-but-3d/blob/915fbc7d6ee4278809848425917727f511e12da0/vercel.json)
+- [klein-sys/biundless at fbcb0ca9](https://github.com/klein-sys/biundless/tree/fbcb0ca9781b70744f1ef81fda2acdbcd903ea97) · [README.md](https://github.com/klein-sys/biundless/blob/fbcb0ca9781b70744f1ef81fda2acdbcd903ea97/README.md) · [package.json](https://github.com/klein-sys/biundless/blob/fbcb0ca9781b70744f1ef81fda2acdbcd903ea97/package.json) · [tests/inputAndSettings.test.ts](https://github.com/klein-sys/biundless/blob/fbcb0ca9781b70744f1ef81fda2acdbcd903ea97/tests/inputAndSettings.test.ts) · [vercel.json](https://github.com/klein-sys/biundless/blob/fbcb0ca9781b70744f1ef81fda2acdbcd903ea97/vercel.json)
+
+See the [GitHub repository register](../../99-System/GitHub%20Repository%20Register.md) for branch, release, and tree coverage and the [GitHub skill inventory](../../Codex/GitHub%20Skill%20Inventory.md) for available source records.
+<!-- github-repository-audit:end -->

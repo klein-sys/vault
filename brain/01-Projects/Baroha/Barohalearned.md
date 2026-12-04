@@ -36,3 +36,17 @@ Published source inspected for this project. [Baroha README](https://github.com/
 ## Skills and plugins
 
 Use the checks in the workflow and the [skill routing guide](../../Codex/Skill%20Routing.md) when extending the project.
+
+<!-- github-repository-audit:start -->
+## GitHub audit checkpoint
+
+The current baseline describes the four-floor puzzle loop. Two dark-fantasy overhaul branches and the asset-integration pull request are historical context. Their file trees contain no new skill entry points.
+
+**Resume check** — Run the two documented test commands and check that the floor pack or root deployment resolves the current assets.
+
+- [klein-sys/Baroha at 31bdeab1](https://github.com/klein-sys/Baroha/tree/31bdeab17e8d5ea1fdc1971022402815e2d13d6c) · [README.md](https://github.com/klein-sys/Baroha/blob/31bdeab17e8d5ea1fdc1971022402815e2d13d6c/README.md) · [tests/run-all-tests.js](https://github.com/klein-sys/Baroha/blob/31bdeab17e8d5ea1fdc1971022402815e2d13d6c/tests/run-all-tests.js) · [package.json](https://github.com/klein-sys/Baroha/blob/31bdeab17e8d5ea1fdc1971022402815e2d13d6c/package.json)
+
+[Historical asset-integration review](https://github.com/klein-sys/Baroha/pull/1)
+
+See the [GitHub repository register](../../99-System/GitHub%20Repository%20Register.md) for branch, release, and tree coverage and the [GitHub skill inventory](../../Codex/GitHub%20Skill%20Inventory.md) for available source records.
+<!-- github-repository-audit:end -->

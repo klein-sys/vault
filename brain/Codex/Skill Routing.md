@@ -20,3 +20,15 @@ Start with the requested deliverable and its next meaningful check. Look up the 
 | User interface check | Browser for web and computer use for supported native UI | Verify a visible UI or use test logs and record the gap. | [Slopefall](../01-Projects/Slopefall/Slopefalllearned.md) |
 
 When a skill needs a connector, select it only if the requested task needs that connector. The available tool can change between projects or sessions.
+
+<!-- github-repository-audit:start -->
+## Reference projects from GitHub
+
+| Task | Start with | Skill or capability to check | First acceptance check |
+| --- | --- | --- | --- |
+| Media editor with a separate export service | [Bratzify](../01-Projects/Bratzify/Bratzifylearned.md) and [preview and render lesson](../06-Lessons/Verify%20preview%20render%20and%20delivery%20separately.md) | Accessibility and responsive design guidance for the editor, plus browser verification for the actual flow. Confirm tool availability before choosing it. | Change one timed caption, render a small authorized input, and check that the downloaded output matches the preview. |
+| Standalone browser lesson | [Cyber-Rail Defender](../01-Projects/Cyber-Rail%20Defender/Cyber-Rail%20Defenderlearned.md) | Game design and browser QA. Look for level progression, touch input, and accessible feedback in the [GitHub skill inventory](GitHub%20Skill%20Inventory.md). | Show a failed and successful action. Open the exact demo offline. |
+| Small portfolio change | [Portfolio](../01-Projects/Portfolio/Portfoliolearned.md) | Design review if the layout changes. Use Browser checks for project links. | Follow the featured links at desktop and phone widths. |
+
+A public skill source can inform a plan even before that skill is installed. Record its role and choose a currently available capability for execution.
+<!-- github-repository-audit:end -->

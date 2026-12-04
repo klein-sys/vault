@@ -31,3 +31,13 @@ Commands and checks here were taken from project evidence or described as next a
 ## Relevant skills
 
 Use [the routing guide](../../Codex/Skill%20Routing.md) to match the current deliverable and confirm installed availability.
+
+<!-- github-repository-audit:start -->
+## GitHub revision to use
+
+The latest regions and mobile framing build on earlier playtest flows. The repository includes a deliberate route back to the village and tracks tests separately from level artwork.
+
+Check village-to-forest transitions in the current build and how a resumed save reaches the changed area.
+
+These commands and checks are documented or proposed. The audit inspected structure and source evidence without running repository deployments or install scripts. See the [repository register](../../99-System/GitHub%20Repository%20Register.md).
+<!-- github-repository-audit:end -->

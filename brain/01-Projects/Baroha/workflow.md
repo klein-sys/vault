@@ -31,3 +31,13 @@ Commands and checks here were taken from project evidence or described as next a
 ## Relevant skills
 
 Use [the routing guide](../../Codex/Skill%20Routing.md) to match the current deliverable and confirm installed availability.
+
+<!-- github-repository-audit:start -->
+## GitHub revision to use
+
+The current baseline describes the four-floor puzzle loop. Two dark-fantasy overhaul branches and the asset-integration pull request are historical context. Their file trees contain no new skill entry points.
+
+Run the two documented test commands and check that the floor pack or root deployment resolves the current assets.
+
+These commands and checks are documented or proposed. The audit inspected structure and source evidence without running repository deployments or install scripts. See the [repository register](../../99-System/GitHub%20Repository%20Register.md).
+<!-- github-repository-audit:end -->

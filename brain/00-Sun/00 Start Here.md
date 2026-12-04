@@ -57,3 +57,11 @@ updated: 2026-12-04
 
 <!-- kickoff-verification -->
 - [How this vault was verified](../99-System/Audit%20Verification.md)
+
+<!-- github-repository-audit:start -->
+## GitHub repositories and skills
+
+- [What GitHub repositories did I review?](../99-System/GitHub%20Repository%20Register.md)
+- [Which GitHub skill versions do I have?](../Codex/GitHub%20Skill%20Inventory.md)
+- [How was the update verified?](../99-System/GitHub%20Audit%20Verification.md)
+<!-- github-repository-audit:end -->

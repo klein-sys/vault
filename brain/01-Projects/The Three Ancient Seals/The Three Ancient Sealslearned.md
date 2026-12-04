@@ -36,3 +36,15 @@ Published source inspected for this project. [The-Three-Ancient-Seals README](ht
 ## Skills and plugins
 
 Use the checks in the workflow and the [skill routing guide](../../Codex/Skill%20Routing.md) when extending the project.
+
+<!-- github-repository-audit:start -->
+## GitHub audit checkpoint
+
+The historical visual and standalone build overhaul preceded the radical rationalization key chests. The tests cover a mix of mathematical rules and runtime checks. Treat the newly added learning step as a separate regression surface.
+
+**Resume check** — Check the retry, correct answer, named key, and exit gate on the exact served or direct-file build used for a demo.
+
+- [klein-sys/The-Three-Ancient-Seals at 4e5e9d5f](https://github.com/klein-sys/The-Three-Ancient-Seals/tree/4e5e9d5fce2bca344c1165a35fab932b3813f454) · [README.md](https://github.com/klein-sys/The-Three-Ancient-Seals/blob/4e5e9d5fce2bca344c1165a35fab932b3813f454/README.md) · [package.json](https://github.com/klein-sys/The-Three-Ancient-Seals/blob/4e5e9d5fce2bca344c1165a35fab932b3813f454/package.json) · [tests/e2e_verify.mjs](https://github.com/klein-sys/The-Three-Ancient-Seals/blob/4e5e9d5fce2bca344c1165a35fab932b3813f454/tests/e2e_verify.mjs) · [src/math/calculusModels.ts](https://github.com/klein-sys/The-Three-Ancient-Seals/blob/4e5e9d5fce2bca344c1165a35fab932b3813f454/src/math/calculusModels.ts)
+
+See the [GitHub repository register](../../99-System/GitHub%20Repository%20Register.md) for branch, release, and tree coverage and the [GitHub skill inventory](../../Codex/GitHub%20Skill%20Inventory.md) for available source records.
+<!-- github-repository-audit:end -->

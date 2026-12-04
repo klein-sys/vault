@@ -33,3 +33,13 @@ Commands and checks here were taken from project evidence or described as next a
 ## Relevant skills
 
 Use [the routing guide](../../Codex/Skill%20Routing.md) to match the current deliverable and confirm installed availability.
+
+<!-- github-repository-audit:start -->
+## GitHub revision to use
+
+The authenticated listing identifies a fork of `junaidjamel/Taskee`. The Android CI workflow exists in the fork. The release listing was empty at audit time, so separately check CI and published delivery when preparing a new build.
+
+Build for an approved test environment and verify task persistence after relaunch. If sharing an Android build, verify its intended delivery link and install.
+
+These commands and checks are documented or proposed. The audit inspected structure and source evidence without running repository deployments or install scripts. See the [repository register](../../99-System/GitHub%20Repository%20Register.md).
+<!-- github-repository-audit:end -->

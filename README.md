@@ -18,3 +18,12 @@ In Obsidian, open the vault switcher, choose **Open folder as vault**, and selec
 ## Refresh a project
 
 Find its register entry, check the latest source and workflow, and update the existing learned note. Keep decisions linked to evidence and record what would change the next action. Start the kickoff skill for a new project. See [Vault Maintenance](brain/99-System/Vault%20Maintenance.md).
+
+<!-- github-repository-audit:start -->
+## GitHub repository audit
+
+- [GitHub repository register](brain/99-System/GitHub%20Repository%20Register.md)
+- [GitHub skill inventory](brain/Codex/GitHub%20Skill%20Inventory.md)
+- [Download reviewed skill snapshots](brain/Codex/GitHub%20Skill%20Exports.md)
+- [Audit scope and kickoff verification](brain/99-System/GitHub%20Audit%20Verification.md)
+<!-- github-repository-audit:end -->

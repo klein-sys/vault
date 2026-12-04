@@ -36,3 +36,15 @@ Published source inspected for this project. [RAIL README](https://github.com/kl
 ## Skills and plugins
 
 Use the checks in the workflow and the [skill routing guide](../../Codex/Skill%20Routing.md) when extending the project.
+
+<!-- github-repository-audit:start -->
+## GitHub audit checkpoint
+
+The commit history includes a touch-control visibility follow-up. The tracked math tests and source entry let a future audit check the build path and the rule separately.
+
+**Resume check** — Verify controls at the tablet/desktop breakpoint and check direct-open standalone play after rebuilding.
+
+- [klein-sys/RAIL at 69ac2e15](https://github.com/klein-sys/RAIL/tree/69ac2e1525d58aa5dc3d318c0f14060234a4cd63) · [README.md](https://github.com/klein-sys/RAIL/blob/69ac2e1525d58aa5dc3d318c0f14060234a4cd63/README.md) · [package.json](https://github.com/klein-sys/RAIL/blob/69ac2e1525d58aa5dc3d318c0f14060234a4cd63/package.json) · [src/main.ts](https://github.com/klein-sys/RAIL/blob/69ac2e1525d58aa5dc3d318c0f14060234a4cd63/src/main.ts) · [test/calculus.test.mjs](https://github.com/klein-sys/RAIL/blob/69ac2e1525d58aa5dc3d318c0f14060234a4cd63/test/calculus.test.mjs)
+
+See the [GitHub repository register](../../99-System/GitHub%20Repository%20Register.md) for branch, release, and tree coverage and the [GitHub skill inventory](../../Codex/GitHub%20Skill%20Inventory.md) for available source records.
+<!-- github-repository-audit:end -->

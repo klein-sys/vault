@@ -33,3 +33,13 @@ Commands and checks here were taken from project evidence or described as next a
 ## Relevant skills
 
 Use [the routing guide](../../Codex/Skill%20Routing.md) to match the current deliverable and confirm installed availability.
+
+<!-- github-repository-audit:start -->
+## GitHub revision to use
+
+The newer deployment fork publishes a v1.0.0 release and later HUD work. The older development mirror’s latest history is about village narration. Treat the tagged artifact, the current demo repository, and the older mirror as distinct checkpoints.
+
+Verify a compact dialogue or boss HUD on a phone-sized viewport and compare the exact revision before updating an offline demo.
+
+These commands and checks are documented or proposed. The audit inspected structure and source evidence without running repository deployments or install scripts. See the [repository register](../../99-System/GitHub%20Repository%20Register.md).
+<!-- github-repository-audit:end -->

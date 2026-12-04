@@ -30,3 +30,13 @@ Commands and checks here were taken from project evidence or described as next a
 ## Relevant skills
 
 Use [the routing guide](../../Codex/Skill%20Routing.md) to match the current deliverable and confirm installed availability.
+
+<!-- github-repository-audit:start -->
+## GitHub revision to use
+
+The desktop source contains v1.8 development, while the inspected published Windows and Linux release trees use v1.7.4 and v1.7.5 preview tags. Identify the exact target before comparing outcomes across OSes or packages.
+
+Verify desktop launch and a simulated or authorized read-only device check for the distributed artifact. Log source, package, and device results independently.
+
+These commands and checks are documented or proposed. The audit inspected structure and source evidence without running repository deployments or install scripts. See the [repository register](../../99-System/GitHub%20Repository%20Register.md).
+<!-- github-repository-audit:end -->

@@ -24,3 +24,9 @@ updated: 2026-12-04
 This register covers public-source notes. Local-only notes and identifiers remain in the local copy.
 
 On refresh, match the stable ID and source fingerprint before changing links. For mutable branch links, record the commit when it is established from the source. See [Vault Maintenance](Vault%20Maintenance.md).
+
+<!-- github-repository-audit:start -->
+## GitHub source register
+
+See the [GitHub Repository Register](GitHub%20Repository%20Register.md) for source revisions and variants. It shares canonical project IDs with the local audit.
+<!-- github-repository-audit:end -->

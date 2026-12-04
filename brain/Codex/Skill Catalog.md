@@ -145,3 +145,9 @@ Skill Creator was used to author the kickoff skill. The kickoff skill was loaded
 | visualize | visualize@openai-curated-remote | 1.0.109 | Active app surface | Catalog only | Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens… |
 | workflow | vercel@openai-curated-remote | 0.54.1 | Active app surface | Catalog only | Vercel Workflow SDK expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume,… |
 | write-page | pages@openai-curated-remote | 0.1.42 | Active app surface | Catalog only | Create or edit requested Page/Space content, or use for prose you have already decided to save as a standalone Markdown file, only if the… |
+
+<!-- github-repository-audit:start -->
+## GitHub source catalog
+
+The [GitHub Skill Inventory](GitHub%20Skill%20Inventory.md) compares repository copies with vault exports. Use it to find new versions and pinned sources. Use this catalog for earlier Codex installation and historical usage evidence.
+<!-- github-repository-audit:end -->

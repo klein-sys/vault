@@ -35,3 +35,13 @@ Commands and checks here were taken from project evidence or described as next a
 ## Relevant skills
 
 Use [the routing guide](../../Codex/Skill%20Routing.md) to match the current deliverable and confirm installed availability.
+
+<!-- github-repository-audit:start -->
+## GitHub revision to use
+
+The historical visual and standalone build overhaul preceded the radical rationalization key chests. The tests cover a mix of mathematical rules and runtime checks. Treat the newly added learning step as a separate regression surface.
+
+Check the retry, correct answer, named key, and exit gate on the exact served or direct-file build used for a demo.
+
+These commands and checks are documented or proposed. The audit inspected structure and source evidence without running repository deployments or install scripts. See the [repository register](../../99-System/GitHub%20Repository%20Register.md).
+<!-- github-repository-audit:end -->

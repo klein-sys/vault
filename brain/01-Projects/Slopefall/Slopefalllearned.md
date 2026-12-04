@@ -36,3 +36,15 @@ Published source inspected for this project. [rpg-2.0 README](https://github.com
 ## Skills and plugins
 
 Use the checks in the workflow and the [skill routing guide](../../Codex/Skill%20Routing.md) when extending the project.
+
+<!-- github-repository-audit:start -->
+## GitHub audit checkpoint
+
+The Vercel configuration publishes the checked-in dist folder. The site does not need an install or build command to serve the current committed artifact.
+
+**Resume check** — Inspect the deployed root and its adjacent assets before accepting a visual or route change.
+
+- [klein-sys/rpg-2.0 at 530410a3](https://github.com/klein-sys/rpg-2.0/tree/530410a3be06263fe5a3e12267a3c06e34c82b2a) · [README.md](https://github.com/klein-sys/rpg-2.0/blob/530410a3be06263fe5a3e12267a3c06e34c82b2a/README.md) · [vercel.json](https://github.com/klein-sys/rpg-2.0/blob/530410a3be06263fe5a3e12267a3c06e34c82b2a/vercel.json) · [dist/index.html](https://github.com/klein-sys/rpg-2.0/blob/530410a3be06263fe5a3e12267a3c06e34c82b2a/dist/index.html)
+
+See the [GitHub repository register](../../99-System/GitHub%20Repository%20Register.md) for branch, release, and tree coverage and the [GitHub skill inventory](../../Codex/GitHub%20Skill%20Inventory.md) for available source records.
+<!-- github-repository-audit:end -->
